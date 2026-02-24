@@ -1,2 +1,2 @@
 # RGBT-SOD-CMCAF
-#Code and results will be released after accept.
+Code and results will be released after accept.
