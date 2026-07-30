@@ -1,5 +1,5 @@
 # RGBT-SOD-CMCAF  
-CMCAF: Conditional Multi-scale Cross-Modal Adaptive Fusion network for RGB-T salient object detection  
+# CMCAF: Conditional Multi-scale Cross-Modal Adaptive Fusion network for RGB-T salient object detection  
 https://www.sciencedirect.com/science/article/pii/S0950705126011974  
 
 
